@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Cars - GoDrive Car Rentals</title>
+  <meta name="description" content="GoDrive Premier Car Rental Service - Luxury, SUV, Sedan & Self Drive vehicles at transparent rates.">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+</head>
+<body data-page="cars">
+  <div id="app-navbar"></div>
+  
+  <div class="py-4 bg-dark text-white mb-4" style="background: linear-gradient(135deg, #111827 0%, #1F252A 100%); border-bottom: 3px solid #3B82F6;">
+    <div class="container text-center">
+      <h2 class="fw-bold text-warning mb-1">Our Luxury Vehicle Fleet</h2>
+      <p class="text-muted mb-0">Browse and filter from top-tier luxury SUVs, sedans, sports, and executive cars.</p>
+    </div>
+  </div>
+  <div class="container mb-5">
+    <div class="row g-4">
+      <div class="col-lg-3">
+        <div class="p-4 rounded-3 border shadow-sm sticky-top" style="top: 90px; z-index: 10; background: var(--dark-card);">
+          <h5 class="fw-bold mb-3 border-bottom pb-2 d-flex justify-content-between align-items-center">
+            <span><i class="fa-solid fa-filter text-warning me-2"></i> Filter Vehicles</span>
+            <a href="cars.html" class="small text-muted text-decoration-none fw-normal">Reset</a>
+          </h5>
+          <form id="cars-filter-form">
+            <div class="mb-3">
+              <label class="form-label small fw-bold text-uppercase">Search Keyword</label>
+              <input type="text" name="q" class="form-control" placeholder="Model, name...">
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold text-uppercase">Brand</label>
+              <select name="brand" class="form-select"></select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold text-uppercase">Category</label>
+              <select name="category" class="form-select"></select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold text-uppercase">Fuel Type</label>
+              <select name="fuel" class="form-select">
+                <option value="">Any Fuel</option>
+                <option value="Petrol">Petrol</option>
+                <option value="Diesel">Diesel</option>
+                <option value="Electric">Electric</option>
+                <option value="Hybrid">Hybrid</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold text-uppercase">Transmission</label>
+              <select name="transmission" class="form-select">
+                <option value="">Any</option>
+                <option value="Automatic">Automatic</option>
+                <option value="Manual">Manual</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold text-uppercase">Min Seats</label>
+              <select name="seats" class="form-select">
+                <option value="0">Any Capacity</option>
+                <option value="2">2+ Seats</option>
+                <option value="4">4+ Seats</option>
+                <option value="5">5+ Seats</option>
+                <option value="7">7+ Seats</option>
+              </select>
+            </div>
+            <div class="mb-4">
+              <label class="form-label small fw-bold text-uppercase">Sort By</label>
+              <select name="sort" class="form-select">
+                <option value="newest">Newest First</option>
+                <option value="price_asc">Price: Low to High</option>
+                <option value="price_desc">Price: High to Low</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-gold w-100"><i class="fa-solid fa-check me-2"></i> Apply Filters</button>
+          </form>
+        </div>
+      </div>
+      <div class="col-lg-9">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <p class="text-muted mb-0" id="cars-count-label"></p>
+        </div>
+        <div class="row g-4" id="cars-grid"></div>
+      </div>
+    </div>
+  </div>
+  <div id="app-footer"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="assets/js/godrive-app.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

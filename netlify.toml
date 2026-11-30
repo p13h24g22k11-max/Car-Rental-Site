@@ -1,0 +1,37 @@
+[build]
+  publish = "dist"
+
+[[redirects]]
+  from = "/index.php"
+  to = "/index.html"
+  status = 301
+
+[[redirects]]
+  from = "/cars.php"
+  to = "/cars.html"
+  status = 301
+
+[[redirects]]
+  from = "/car-details.php"
+  to = "/car-details.html"
+  status = 301
+
+[[redirects]]
+  from = "/booking.php"
+  to = "/booking.html"
+  status = 301
+
+[[redirects]]
+  from = "/services.php"
+  to = "/services.html"
+  status = 301
+
+[[redirects]]
+  from = "/about.php"
+  to = "/about.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact.php"
+  to = "/contact.html"
+  status = 301
